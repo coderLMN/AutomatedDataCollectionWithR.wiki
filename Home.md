@@ -1,1 +1,1 @@
-Welcome to the AutomatedDataCollectionWithR wiki!
+## 原书的勘误表网址是 http://www.r-datacollection.com/errata/errata.pdf
